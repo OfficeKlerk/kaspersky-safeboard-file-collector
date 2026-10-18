@@ -1,0 +1,9 @@
+# сборка
+build/
+build-*/
+cmake-build-*/
+
+# IDE и macOS
+.idea/
+.vscode/
+.DS_Store
